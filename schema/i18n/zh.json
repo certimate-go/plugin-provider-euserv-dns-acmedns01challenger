@@ -1,0 +1,8 @@
+{
+  "plugin.euserv-dns.name": "EUserv",
+  "plugin.euserv-dns.description": "通过 EUserv 完成 ACME DNS-01 验证。",
+  "plugin.euserv-dns.access.email": "邮箱",
+  "plugin.euserv-dns.access.password": "密码",
+  "plugin.euserv-dns.access.orderId": "订单 ID",
+  "plugin.euserv-dns.config.httpTimeout": "HTTP 超时"
+}

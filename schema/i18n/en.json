@@ -1,0 +1,8 @@
+{
+  "plugin.euserv-dns.name": "EUserv",
+  "plugin.euserv-dns.description": "ACME DNS-01 via EUserv.",
+  "plugin.euserv-dns.access.email": "The customer email address. You can also use the customer id instead",
+  "plugin.euserv-dns.access.password": "The customer account password",
+  "plugin.euserv-dns.access.orderId": "The order ID of the API contract that you want to use for this login session",
+  "plugin.euserv-dns.config.httpTimeout": "API request timeout in seconds"
+}

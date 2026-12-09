@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "euserv-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "email",
+        "valueType": "text",
+        "labelKey": "plugin.euserv-dns.access.email",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.euserv-dns.access.password",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "orderId",
+        "valueType": "text",
+        "labelKey": "plugin.euserv-dns.access.orderId",
+        "required": true
+      }
+    ]
+  }
+}
